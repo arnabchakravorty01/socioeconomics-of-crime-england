@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Socioeconomics of Crime · Interactive 3D figures</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#203541;background:#f2f4f2;font-family:Inter,"Segoe UI",Arial,sans-serif;font-size:15px;line-height:1.45}
+main{max-width:1080px;margin:0 auto;padding:26px 24px 34px}header{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;margin:0 0 18px}
+h1,h2,p{margin:0}h1{font:600 clamp(22px,3vw,34px)/1.15 Georgia,serif;letter-spacing:-.025em}label{font-weight:650;color:#394f59;font-size:13px}select,button{font:inherit;color:#233842;background:white;border:1px solid #adc0bf;border-radius:5px;padding:6px 11px}
+nav{display:flex;flex-direction:column;gap:3px;max-width:100%}article{background:white;border:1px solid #d1dcda;border-radius:10px;padding:20px 25px 14px}
+h2{font-size:clamp(19px,2.1vw,25px);line-height:1.2}.caption{color:#455c65;margin:6px 0 8px;max-width:85ch}
+.axes{display:flex;flex-wrap:wrap;gap:2px 18px;font-size:13px;color:#324954}.axes b{color:#00686b;margin-right:3px}
+.plot{height:clamp(335px,53vh,495px);min-height:320px;width:100%;display:block;touch-action:none;user-select:none;cursor:grab;outline-offset:-2px}
+.plot:active{cursor:grabbing}button{cursor:pointer;font-weight:600;font-size:13px}button:hover{background:#e9f4f2}
+:focus-visible{outline:2px solid #007a7c;outline-offset:2px}.legend{display:flex;flex-wrap:wrap;gap:3px 14px;font-size:13px;align-items:center}.swatch{display:inline-block;vertical-align:middle;width:10px;height:10px;border-radius:50%;margin-right:5px}
+.controls{display:flex;gap:7px;align-items:center;flex-wrap:wrap;margin:7px 0}.help{font-size:13px;color:#4d626a;margin-left:auto}
+.detail{margin-top:10px;padding:10px 12px;background:#f0f6f5;border-left:3px solid #007276;border-radius:3px;font-size:14px;min-height:44px}.detail b{margin-right:8px}
+#lookup{min-width:170px;max-width:100%;font-size:13px}body.embedded{background:#fff}.embedded main{padding:0}.embedded header{display:none}.embedded article{border:0;padding:7px 9px}.embedded .plot{height:clamp(280px,53vh,370px)}
+@media(max-width:680px){main{padding:12px 8px}header{align-items:stretch;flex-direction:column;gap:8px;margin-bottom:10px}article{padding:14px 9px}.help{margin-left:0;width:100%}.axes{gap:2px 9px}.plot{min-height:275px}.caption{font-size:14px}}
+.db{margin:0 0 12px;background:white;border:1px solid #d1dcda;border-radius:7px;padding:9px 14px}.db summary{cursor:pointer;font-weight:650;color:#27555b}.db article{border:none;padding:12px 0 0}.db h3{font-size:17px;margin:12px 0 4px}.db p{margin:6px 0}.db table{border-collapse:collapse;min-width:650px;width:100%;text-align:left;font-size:14px;line-height:1.45}.db th,.db td{padding:8px 9px;vertical-align:top;border-bottom:1px solid #d7e0de}.db th{background:#eaf1ef}.db .tablewrap{overflow:auto}.db code{font-size:.93em;color:#254c54}.embedded .db{display:none}
+
+:root{color-scheme:light}body{background:#eff3f1;color:#203d40}.standalone main{max-width:1220px;padding:30px clamp(12px,3vw,42px) 40px}.standalone header{display:block;margin:0 0 18px;border-top:4px solid #136b69;padding-top:16px}.standalone h1{font-size:clamp(29px,4vw,47px);font-weight:normal;color:#153a3e}.scope{margin:6px 0 11px;color:#48615e;font-size:15px}.navline,.datasets,.paging,.chooser{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.navline button[aria-pressed=true]{background:#195c5a;color:#fff;border-color:#195c5a}.chooser{margin:0 0 12px}.chooser select,.datasets select{max-width:100%;width:min(100%,460px)}.chapter{font-size:13px;font-weight:700;color:#236f69;margin-bottom:4px}.source{font-size:12px;color:#526b6b;margin:9px 0 0}.standalone .plot{height:clamp(345px,53vh,510px)}.table-clip{overflow:auto;max-height:55vh;margin-top:13px;border:1px solid #d3dfdb}.table-clip table{border-collapse:separate;border-spacing:0;min-width:100%;font-variant-numeric:tabular-nums;font-size:13px}.table-clip th,.table-clip td{padding:7px 10px;border-bottom:1px solid #e1e8e4;white-space:nowrap;text-align:left}.table-clip th{background:#dfece7;color:#20433f;position:sticky;top:0}.table-clip tr:nth-child(even){background:#f5f8f6}.datasets input{border:1px solid #9fb3ad;border-radius:4px;padding:7px 9px;max-width:100%;font:inherit}.datasets{margin-top:13px}.paging{margin-top:12px}.paging span{margin-right:auto;color:#45615d}.embedded .chooser,.embedded .show-data,.embedded .chapter{display:none}[hidden]{display:none!important}button:disabled{opacity:.4;cursor:default}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #247773}#table-help{margin-top:6px}.db{margin-bottom:16px}.embedded .source{margin-top:5px}.embedded #figure-view{padding-top:2px}@media(max-width:680px){.standalone main{padding:12px 8px 24px}.standalone .plot{height:345px}.db{margin-bottom:9px}}
+.finding{font-weight:650;color:#17655e;margin:6px 0 2px;max-width:90ch}.embedded .finding{font-size:14px}.table-clip th button{font:inherit;font-weight:bold;color:inherit;border:0;background:transparent;padding:0;text-align:left;white-space:nowrap}</style></head><body class="__MODE__"><main>
+<header><h1>The Socioeconomics of Crime</h1><p class="scope">England, October 2025–September 2026 · 36 complete police force areas · 31,341 neighbourhoods</p><div class="navline" aria-label="Explore the study"><button id="tab-fig" aria-pressed="true">3D figures</button><button id="tab-data" aria-pressed="false">Data tables</button></div></header><!--schema:start--><details class="db" id="database-design"><summary>Database design and table relationships</summary><article><p><strong>Which table is the main one?</strong> The police street records are the main source of events. <strong>For the neighbourhood analysis, the left-hand table is the English rows of <code>geography.csv</code></strong>, one row per neighbourhood. The distinction matters. A neighbourhood can have residents and zero recorded offences. Starting the join from incidents would lose it. <strong>For council comparisons, the main table becomes the crime rate grouped by council</strong> for the relevant dates.</p>
+<p>The notebook implements these relationships with Pandas. “One row per” describes the grain of a table. A key uniquely identifies a row at that grain. LSOA is a neighbourhood and LAD is a local authority district (council).</p>
+<h3 id="neighbourhood-analysis">Neighbourhood analysis</h3>
+<div class="tablewrap"><table>
+<thead>
+<tr class="header">
+<th>Table or source</th>
+<th>Role and grain</th>
+<th>Key and relationship</th>
+<th>What it contributes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>geography.csv</code> → <code>english</code></td>
+<td><strong>Main join table.</strong> One row per English neighbourhood after filtering.</td>
+<td>Unique <code>lsoa21cd</code>. Each neighbourhood carries its council code <code>lad25cd</code>.</td>
+<td>The neighbourhood and council names, the list of areas and the route to the council analysis.</td>
+</tr>
+<tr class="even">
+<td><code>deprivation.csv</code></td>
+<td>Secondary lookup. One row per English neighbourhood.</td>
+<td>Inner merge on <code>lsoa21cd</code>, <strong>one-to-one</strong>.</td>
+<td>Six national domain deciles covering income, employment, education, health, barriers to housing and services, and living environment. Identical key sets are checked before joining.</td>
+</tr>
+<tr class="odd">
+<td><code>population.csv</code></td>
+<td>Secondary lookup. One row per English neighbourhood.</td>
+<td>Inner merge on <code>lsoa21cd</code>, <strong>one-to-one</strong>.</td>
+<td>Mid-2024 residents, the denominator for rates per 1,000.</td>
+</tr>
+<tr class="even">
+<td><code>population_age.csv</code> and <code>supplementary_deprivation.csv</code></td>
+<td>Two secondary lookups, each with one row per neighbourhood.</td>
+<td>Join each on <code>lsoa21cd</code>, one-to-one.</td>
+<td>Five resident age bands, the child income deprivation decile (IDACI) and the older-person decile (IDAOPI). The age bands must sum to the population.</td>
+</tr>
+<tr class="odd">
+<td><code>council_forces.csv</code></td>
+<td>Secondary lookup. One row per council.</td>
+<td>Left merge on <code>lad25cd</code>, <strong>many neighbourhoods to one council</strong>.</td>
+<td>Every neighbourhood's home police force. Restricting to complete forces produces <code>cohort</code>.</td>
+</tr>
+<tr class="even">
+<td>Monthly CSVs in <code>street_records.zip</code></td>
+<td><strong>Main event source.</strong> One row per published street record.</td>
+<td>Month and reporting force identify a file. Retained row fields do not uniquely identify an incident. Group by month, neighbourhood and crime category before joining.</td>
+<td>Counts of each offence category. Across a chosen period, sum to one row per neighbourhood, then <strong>left join counts onto</strong> <code>cohort</code> by <code>lsoa21cd</code> to create the period table, e.g. <code>annual</code>.</td>
+</tr>
+<tr class="odd">
+<td><code>source_audit.csv</code></td>
+<td>Verification table. One row per expected month and force in the extract.</td>
+<td>Match the <strong>present</strong> rows to calculated file counts on <code>(month, force)</code>, <strong>one-to-one</strong>.</td>
+<td>Independent totals to test the calculations. This table is used only in the audit.</td>
+</tr>
+</tbody>
+</table></div>
+<p>In the code, the location field <code>LSOA code</code> becomes <code>lsoa21cd</code>. The intermediate <code>monthly</code> table has one row per <code>(month, lsoa21cd)</code> and a count column for each category. For October 2025 to September 2026, <code>area_totals</code> sums these columns by <code>lsoa21cd</code> and joins them onto <code>cohort</code>, producing <code>annual</code>.</p>
+<p>A file missing from an expected force-month in the main year excludes that force from the common cohort. An eligible neighbourhood with no offences receives a count of zero after the left join. These choices keep the meanings of <em>missing</em> and <em>zero</em> separate.</p>
+<h3 id="council-analysis">Council analysis</h3>
+<div class="tablewrap"><table>
+<thead>
+<tr class="header">
+<th>Table or source</th>
+<th>Role and grain</th>
+<th>Key and relationship</th>
+<th>What it contributes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>crime_nine</code>, <code>crime_year</code>, <code>crime_survey</code></td>
+<td><strong>Main analysis tables.</strong> Each has one row per council for a different crime window.</td>
+<td>Group neighbourhood counts and residents by <code>lad25cd</code>, then divide the summed counts by summed residents. The main two-indicator comparison starts from <code>crime_nine</code>.</td>
+<td>Nine-month crime rate, main-year crime rate or LI01-aligned crime rate.</td>
+</tr>
+<tr class="even">
+<td><code>claimants.csv</code> (CC01)</td>
+<td>Secondary measure. One row per source council and month.</td>
+<td>Source key <code>(source_lad_code, month)</code>. Average the required 9 or 12 monthly proportions per <code>lad25cd_exact</code>. Its values match the crime-table index <code>lad25cd</code>.</td>
+<td>Monthly claimants as a percentage of residents aged 16–64. Joined to the nine-month and main-year analyses.</td>
+</tr>
+<tr class="odd">
+<td><code>homelessness_A1.csv</code></td>
+<td>Secondary measure. One row per source council and quarter.</td>
+<td>Source key <code>(source_lad_code, quarter_end)</code>. Require all three quarters and average per council. Join the resulting <code>source_lad_code</code> to <code>lad25cd</code>.</td>
+<td>Mean quarterly initial relief duties per 1,000 households, for the nine-month comparison.</td>
+</tr>
+<tr class="even">
+<td><code>housing_prevention.csv</code></td>
+<td>Secondary measure, one council-quarter.</td>
+<td>Merge with the relief table on <code>(source_lad_code, quarter_end)</code>, one-to-one.</td>
+<td>Published initial prevention duties and their rate per 1,000 households. The quarterly comparison keeps dates separate.</td>
+</tr>
+<tr class="odd">
+<td><code>labour_survey.csv</code> (LI01)</td>
+<td>Secondary measure. One annual record per source council in this extract.</td>
+<td>Match exact council codes <code>lad25cd_exact</code> to <code>lad25cd</code> in <code>crime_survey</code> for July 2025–June 2026.</td>
+<td>The unemployment comparison uses its own reference year and council sample.</td>
+</tr>
+<tr class="even">
+<td><code>names</code></td>
+<td>Derived lookup from the neighbourhood cohort. One row per council.</td>
+<td>Join its unique index <code>lad25cd</code> to the crime-table index, <strong>one-to-one</strong>.</td>
+<td>A readable council name for the figure and council selector.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The nine-month result is called <strong><code>common</code></strong>. One row means one council with crime, claimant and housing measures for the common period. Joining nine monthly claim rows directly to three quarterly housing rows could produce <strong>27 rows for a single council</strong> and repeat its crime counts. Calculating one value per council in each source first prevents that error. The executable checks below the joins test that this design holds in the supplied data.</p>
+<h3 id="birmingham-spatial-analysis">Birmingham spatial analysis</h3>
+<p>The main event source also supplies published longitude and latitude. The spatial extract aggregates offences before plotting. Its key is <code>(month, lsoa21cd, crime_type, east_km, north_km)</code>. Summing by grid cell gives one annual height. Summing by month and offence category reproduces the independently counted Birmingham police totals. Rejoining cell rows to the neighbourhood table would repeat population counts.</p>
+</article></details><!--schema:end-->
+<article id="figure-view"><div class="chooser"><label for="choice">Choose a figure</label><select id="choice"></select><button id="underlying" class="show-data">See its data</button></div><div class="chapter" id="chapter"></div><h2 id="title"></h2><p class="finding" id="finding"></p><p class="caption" id="caption"></p><div class="axes" id="axes"></div>
+<svg id="plot" class="plot" role="img" tabindex="0" aria-label="Three-dimensional chart. Use arrow keys to rotate, plus or minus to zoom, and Home to reset."></svg>
+<div class="legend" id="legend"></div>
+<div class="controls"><label for="lookup">Inspect a value</label><select id="lookup"></select>
+<button id="reset" type="button">Reset view</button><button id="smaller" type="button" aria-label="Zoom out">−</button><button id="larger" type="button" aria-label="Zoom in">+</button>
+<span class="help">Drag or use arrow keys to rotate. Scroll to zoom.</span></div>
+<div id="detail" class="detail" aria-live="polite"></div><p class="source" id="source"></p></article>
+<article id="data-view" hidden><h2>Explore the data</h2><div class="datasets"><label for="table-choice">Table</label><select id="table-choice"></select></div><p id="table-help" class="caption"></p><div class="datasets"><label for="search">Filter rows</label><input id="search" type="search" placeholder="Name, code, month or value"><button id="download">Download matching CSV</button></div><div class="table-clip"><table id="records"></table></div><div class="paging"><span id="counts" aria-live="polite"></span><button id="previous">Previous</button><button id="next">Next</button></div></article>
+<noscript>Enable JavaScript to rotate the figures in this downloaded file.</noscript></main>
+<script type="application/json" id="tables-data">__TABLE_DATA__</script>
+<script type="application/json" id="figures">__FIGURE_DATA__</script>
+<script>
+(function(){
+"use strict";
+const all = JSON.parse(document.getElementById("figures").textContent);
+const id = x => document.getElementById(x);
+const svg = id("plot"), choice = id("choice"), lookup = id("lookup");
+const NS = "http://www.w3.org/2000/svg", radians = Math.PI/180;
+let scene, items, selected, camera, projected = [], drag = null;
+function element(tag, attrs, parent, value) {
+  const el = document.createElementNS(NS,tag);
+  Object.keys(attrs).forEach(k => el.setAttribute(k,attrs[k]));
+  if (value !== undefined) el.textContent = value;
+  parent.appendChild(el); return el;
+}
+function line(parent,a,b,style) {
+  return element("line",Object.assign({x1:a[0],y1:a[1],x2:b[0],y2:b[1]},style),parent);
+}
+function addOption(list,value,text) {
+  const o = document.createElement("option"); o.value=value; o.textContent=text; list.appendChild(o);
+}
+function reset() { camera={az:scene.az,el:scene.el,zoom:1}; draw(); }
+function showDetail(index) {
+  const target=id("detail"); target.textContent="";
+  const b=document.createElement("b"); b.textContent=items[index].p.name;
+  target.appendChild(b); target.appendChild(document.createTextNode(items[index].p.detail));
+}
+function pick(index) { selected=index; lookup.value=index; showDetail(index); draw(); }
+function choose(fig) {
+  scene=fig; choice.value=scene.id; id("chapter").textContent=scene.chapter; id("finding").textContent=scene.finding; id("source").textContent=scene.source;
+  id("title").textContent=scene.title; id("caption").textContent=scene.caption;
+  id("axes").textContent=""; id("legend").textContent=""; lookup.textContent="";
+  scene.axes.forEach((a,j) => {
+    const span=document.createElement("span"), b=document.createElement("b"); b.textContent="XYZ"[j];
+    span.appendChild(b); span.appendChild(document.createTextNode(a.label)); id("axes").appendChild(span);
+  });
+  items=[];
+  scene.groups.forEach(g=>{
+    if(!g.points.length) return;
+    const span=document.createElement("span"), mark=document.createElement("i");
+    mark.className="swatch"; mark.style.background=g.colour; span.appendChild(mark);
+    span.appendChild(document.createTextNode(g.name)); id("legend").appendChild(span);
+    g.points.forEach(p=>items.push({p:p,g:g}));
+  });
+  const order=items.map((it,i)=>[it.p.name,i]);
+  if(scene.id==="councils"||scene.id==="forces"||scene.id==="offences") order.sort((a,b)=>a[0].localeCompare(b[0],"en"));
+  order.forEach(pair=>addOption(lookup,pair[1],pair[0]));
+  selected=Math.max(0,items.findIndex(it=>it.p.name===scene.focus));
+  lookup.value=selected; showDetail(selected); reset();
+}
+function draw(){
+  if(!scene)return;
+  const w=Math.max(250,svg.clientWidth), h=Math.max(200,svg.clientHeight);
+  svg.setAttribute("viewBox","0 0 "+w+" "+h); svg.textContent="";
+  const root=element("g",{},svg);
+  const a=camera.az*radians,e=camera.el*radians,ca=Math.cos(a),sa=Math.sin(a),ce=Math.cos(e),se=Math.sin(e);
+  const widthFactor=1.75*Math.abs(sa)+1.55*Math.abs(ca);
+  const heightFactor=1.30*Math.abs(ce)+(1.75*Math.abs(ca)+1.55*Math.abs(sa))*Math.abs(se);
+  const unit=Math.min((w-(w<480?78:138))/widthFactor,(h-86)/heightFactor)*camera.zoom;
+  const centreY=h*.5-9;
+  function project(v){
+    const x=(v[0]-.5)*1.75,y=(v[1]-.5)*1.55,z=(v[2]-.5)*1.3;
+    const depth=x*ca+y*sa,side=-x*sa+y*ca;
+    return [w*.50+unit*side,centreY-unit*(z*ce-depth*se),depth*ce+z*se];
+  }
+  function normalized(x,j){const r=scene.axes[j].range;return (x-r[0])/(r[1]-r[0]);}
+  function pointOn(axis,pos,constant){const v=constant.slice();v[axis]=pos;return project(v);}
+  const frontX=ca>=0?1:0,frontY=sa>=0?1:0,backX=1-frontX,backY=1-frontY;
+  const plane=corners=>element("polygon",{points:corners.map(v=>project(v).slice(0,2).join(",")).join(" "),fill:"#f4f7f6",stroke:"#d7e2df","stroke-width":1},root);
+  plane([[0,0,0],[1,0,0],[1,1,0],[0,1,0]]);
+  const grid={stroke:"#d5dfdd","stroke-width":1};
+  scene.axes[0].ticks.forEach(v=>{const p=normalized(v,0);line(root,project([p,0,0]),project([p,1,0]),grid);});
+  scene.axes[1].ticks.forEach(v=>{const p=normalized(v,1);line(root,project([0,p,0]),project([1,p,0]),grid);});
+  scene.axes[2].ticks.forEach(v=>{const p=normalized(v,2);line(root,project([backX,backY,p]),project([frontX,backY,p]),grid);line(root,project([backX,backY,p]),project([backX,frontY,p]),grid);});
+  const ends=[[0,frontY,0],[frontX,0,0],ca*sa>=0?[frontX,backY,0]:[backX,frontY,0]];
+  const axisLine={stroke:"#647c80","stroke-width":1.3};
+  const origin=[w*.5,centreY];
+  scene.axes.forEach((axis,j)=>{
+    const base=ends[j], mid=pointOn(j,.5,base);
+    let dx=mid[0]-origin[0],dy=mid[1]-origin[1];const norm=Math.hypot(dx,dy)||1;dx/=norm;dy/=norm;
+    if(j<2){dx*=.55;dy=Math.max(dy,.66);}else{dx=mid[0]<origin[0]?-1:1;dy=-.07;}
+    line(root,pointOn(j,0,base),pointOn(j,1,base),axisLine);
+    const dense=axis.ticks.length>7 && (w<580||Math.abs(pointOn(j,1,base)[0]-pointOn(j,0,base)[0])<165);
+    axis.ticks.forEach((v,k)=>{
+      const t=pointOn(j,normalized(v,j),base);
+      line(root,t,[t[0]+dx*4,t[1]+dy*4],axisLine);
+      if(dense && k%2 && k!==axis.ticks.length-1)return;
+      const edgeShift=j<2 && (k===0 || k===axis.ticks.length-1) ? Math.sign(mid[0]-t[0])*10 : 0;
+      element("text",{x:t[0]+dx*(j===2?8:10)+edgeShift,y:t[1]+dy*14+4,"text-anchor":j===2?(dx<0?"end":"start"):"middle","font-size":w<480?10:12,fill:"#3e555e"},root,axis.labels[k]);
+    });
+    const off=j===2?42:37;
+    element("text",{x:Math.max(21,Math.min(w-21,mid[0]+dx*off)),y:Math.max(11,Math.min(h-3,mid[1]+dy*off+4)),"text-anchor":(j===2 && w>=480)?(dx<0?"end":"start"):"middle","font-size":w<480?11:13,"font-weight":"bold",fill:"#25454b"},root,w<480?"XYZ"[j]:axis.short);
+  });
+  const pos = v => project(v.map(normalized));
+  const coords = v => v.map(p=>p.slice(0,2).join(",")).join(" ");
+  const paint=[], layer=scene.layer;
+  function collect(points,tag,attrs,zBias=0){
+    const vertices=points.map(pos);
+    paint.push({depth:vertices.reduce((sum,p)=>sum+p[2],0)/vertices.length+zBias,tag:tag,
+                attrs:Object.assign({points:coords(vertices)},attrs)});
+  }
+  layer.faces.forEach((face,i)=>collect(face,"polygon",{fill:layer.facecolors[i],opacity:layer.opacity,
+       stroke:scene.kind==="surface"?layer.facecolors[i]:"#ffffff","stroke-width":scene.kind==="bars"?.28:.35,"data-face":i}));
+  layer.paths.forEach(edge=>{for(let i=1;i<edge.v.length;i++)collect([edge.v[i-1],edge.v[i]],"polyline",
+       {fill:"none",stroke:edge.colour,"stroke-width":edge.width,opacity:.9,"data-path":1},.001);});
+  scene.groups.forEach(g=>{if(g.line)for(let i=1;i<g.points.length;i++)collect([g.points[i-1].xyz,g.points[i].xyz],"polyline",
+       {fill:"none",stroke:g.colour,"stroke-width":2.1},.002);});
+  const lonely=new Set((layer.isolated||[]).map(v=>v.join(",")));
+  projected=items.map((it,i)=>({at:pos(it.p.xyz),i:i,g:it.g}));
+  projected.forEach(o=>{
+    let surface=scene.kind==="surface"&&!lonely.has(items[o.i].p.xyz.join(","));
+    paint.push({depth:o.at[2]+.003,tag:"circle",attrs:{cx:o.at[0],cy:o.at[1],r:surface?1.9:o.g.size,
+      fill:o.g.colour,opacity:surface?.08:o.g.size<4?.74:.95,stroke:surface?"none":"white","stroke-width":.45,"data-point":o.i}});
+  });
+  paint.sort((a,b)=>a.depth-b.depth).forEach(mark=>element(mark.tag,mark.attrs,root));
+  const s=projected[selected]; if(s){
+    element("circle",{cx:s.at[0],cy:s.at[1],r:s.g.size+3.2,fill:"none",stroke:"#172f38","stroke-width":1.55,"pointer-events":"none"},root);
+  }
+  svg.setAttribute("data-camera",[camera.az,camera.el,camera.zoom].join(","));
+}
+function orbit(az,el){camera.az=(camera.az+az)%360;camera.el=Math.max(-75,Math.min(85,camera.el+el));draw();}
+function zoom(f){camera.zoom=Math.max(.55,Math.min(2,camera.zoom*f));draw();}
+svg.addEventListener("pointerdown",ev=>{if(ev.button!==0)return;svg.focus();svg.setPointerCapture(ev.pointerId);drag={x:ev.clientX,y:ev.clientY,sx:ev.clientX,sy:ev.clientY,moved:false};});
+svg.addEventListener("pointermove",ev=>{
+  if(!drag)return;
+  const dx=ev.clientX-drag.x,dy=ev.clientY-drag.y;
+  if(Math.hypot(ev.clientX-drag.sx,ev.clientY-drag.sy)>3)drag.moved=true;
+  if(drag.moved)orbit(-dx*.5,dy*.42);drag.x=ev.clientX;drag.y=ev.clientY;
+});
+svg.addEventListener("pointerup",ev=>{
+  if(!drag)return;
+  if(!drag.moved){
+    const r=svg.getBoundingClientRect(),x=ev.clientX-r.left,y=ev.clientY-r.top;
+    let best=-1,dist=13;
+    projected.forEach(o=>{const d=Math.hypot(o.at[0]-x,o.at[1]-y);if(d<=dist){best=o.i;dist=d;}});
+    if(best>=0)pick(best);
+  }
+  drag=null;
+});
+svg.addEventListener("pointercancel",()=>{drag=null;});
+svg.addEventListener("wheel",ev=>{ev.preventDefault();zoom(ev.deltaY>0?.92:1.08);},{passive:false});
+svg.addEventListener("keydown",ev=>{
+  const moves={ArrowLeft:[-8,0],ArrowRight:[8,0],ArrowUp:[0,6],ArrowDown:[0,-6]};
+  if(moves[ev.key]){ev.preventDefault();orbit.apply(null,moves[ev.key]);}
+  else if(["+","=","-","Home"].includes(ev.key)){ev.preventDefault();if(ev.key==="Home")reset();else zoom(ev.key==="-"?.9:1.1);}
+});
+const grouped=new Map();
+all.forEach(s=>{if(!grouped.has(s.chapter)){const g=document.createElement("optgroup");g.label=s.chapter;choice.appendChild(g);grouped.set(s.chapter,g);}addOption(grouped.get(s.chapter),s.id,s.title);});
+const tableFor={coverage:"coverage",deciles:"domains",joint:"joint",monthly:"monthly_deciles",type_time:"monthly_offences",children:"child_distribution",age:"age",forces:"forces",offences:"offences",hill:"birmingham_grid",housing:"housing",change:"change",correlations:"correlations",councils:"councils"};
+let tables=null,active=null,matching=[],page=0,pageSize=20,queryCache=null;
+const HEADERS={
+ lsoa21cd:"Neighbourhood code",lsoa21nm:"Neighbourhood",lad25cd:"Council code",lad25nm:"Council",source_lad_code:"Source council code",source_lad_name:"Source council name",lad25cd_exact:"Matched council code",
+ police_force_area:"Home police force",force:"Reporting force",age_0_15:"Residents aged 0–15",age_16_29:"Aged 16–29",age_30_44:"Aged 30–44",age_45_64:"Aged 45–64",age_65_plus:"Aged 65+",
+ population_mid_2024:"Residents (mid-2024)",population_16_to_64_mid_2024:"Residents aged 16–64",claimant_pct:"Claimants (%)",relief_rate:"Relief / 1,000 households",prevention_rate:"Prevention / 1,000 households",
+ idaci_decile:"Child deprivation decile",idaopi_decile:"Older-person deprivation decile",idaci_quintile:"Child deprivation fifth",idaopi_quintile:"Older-person deprivation fifth",age_quartile:"65+ share quartile",
+ rate:"Offences / 1,000 residents",local_rate:"Local offences / 1,000 residents",offences:"Offences",crime_type:"Offence category",crime_rate:"Crime / 1,000 residents",rate_30_days:"Offences / 1,000 per 30 days",
+ east_km:"Easting (km)",north_km:"Northing (km)",records:"Recorded offences",share_of_city_pct:"Share of city offences (%)",rate_per_100k_per_day:"Daily offences / 100,000",
+ claimant_change_pp:"Claimant change (pp)",crime_change_30d:"30-day crime-rate change",residents:"Residents",shown:"Shown in figure"
+};
+function readable(k){if(HEADERS[k])return HEADERS[k];const words=k.replace(/_/g," ");return words.charAt(0).toUpperCase()+words.slice(1);}
+function fieldValue(v){if(v===null)return "—";if(typeof v==="number")return v.toLocaleString("en-GB",{maximumFractionDigits:4});if(typeof v==="boolean")return v?"Yes":"No";return v;}
+let sortCol=-1,sortAsc=true;
+function orderRows(){if(sortCol<0)return;const rows=tables[active].data;
+ matching.sort((i,j)=>{const a=rows[i][sortCol],b=rows[j][sortCol];if(a===b)return i-j;if(a===null)return 1;if(b===null)return -1;
+ const diff=typeof a==="number"&&typeof b==="number"?a-b:String(a).localeCompare(String(b),"en");return sortAsc?diff:-diff;});}
+
+function loadTables(){if(tables)return; tables=JSON.parse(id("tables-data").textContent);Object.keys(tables).forEach(k=>addOption(id("table-choice"),k,tables[k].title));}
+function selectTable(k){
+ loadTables();active=tables[k]?k:Object.keys(tables)[0];if(!active)return;
+ sortCol=-1;sortAsc=true;id("table-choice").value=active;id("search").value="";id("table-help").textContent=tables[active].description;queryCache=null;filterTable();
+}
+function filterTable(){const t=tables[active],q=id("search").value.trim().toLowerCase();
+ if(q && !queryCache)queryCache=t.data.map(r=>r.join(" ").toLowerCase());
+ matching=[];t.data.forEach((r,i)=>{if(!q||queryCache[i].includes(q))matching.push(i);});orderRows();page=0;paintTable();}
+function paintTable(){const t=tables[active],table=id("records");table.textContent="";
+ const head=table.createTHead().insertRow();t.columns.forEach((c,k)=>{const th=document.createElement("th"),button=document.createElement("button");th.scope="col";button.title="Sort by "+readable(c)+" ("+c+")";button.textContent=readable(c)+(sortCol===k?(sortAsc?" ↑":" ↓"):"");th.setAttribute("aria-sort",sortCol===k?(sortAsc?"ascending":"descending"):"none");button.onclick=()=>{sortAsc=sortCol===k?!sortAsc:true;sortCol=k;orderRows();page=0;paintTable();};th.appendChild(button);head.appendChild(th);});
+ const tbody=table.createTBody(),start=page*pageSize,end=Math.min(start+pageSize,matching.length);
+ matching.slice(start,end).forEach(i=>{const row=tbody.insertRow();t.data[i].forEach(v=>{const cell=row.insertCell();cell.textContent=fieldValue(v);if(v!==null)cell.title=String(v);});});
+ id("counts").textContent=(matching.length?(start+1).toLocaleString()+"–"+end.toLocaleString()+" of ":"")+matching.length.toLocaleString()+" matching rows";
+ id("previous").disabled=page===0;id("next").disabled=end>=matching.length;id("download").disabled=!matching.length;}
+function tab(data,key){id("figure-view").hidden=data;id("data-view").hidden=!data;id("tab-fig").setAttribute("aria-pressed",String(!data));id("tab-data").setAttribute("aria-pressed",String(data));
+ if(data){if(key||!active)selectTable(key||"neighbourhoods");}else draw();}
+function exportCSV(){const t=tables[active],escape=v=>'"'+String(v==null?"":v).replace(/"/g,'""')+'"';
+ const csv=[t.columns,...matching.map(i=>t.data[i])].map(r=>r.map(escape).join(",")).join("\r\n");
+ const url=URL.createObjectURL(new Blob(["\uFEFF",csv],{type:"text/csv;charset=utf-8"})),a=document.createElement("a");
+ a.href=url;a.download=active+".csv";a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);}
+id("tab-fig").onclick=()=>tab(false);id("tab-data").onclick=()=>tab(true);
+id("underlying").onclick=()=>tab(true,tableFor[scene.id]);id("table-choice").onchange=e=>selectTable(e.target.value);
+id("search").oninput=filterTable;id("previous").onclick=()=>{if(page>0){page--;paintTable();}};
+id("next").onclick=()=>{if((page+1)*pageSize<matching.length){page++;paintTable();}};id("download").onclick=exportCSV;
+function fromHash(){choose(all.find(s=>"#"+s.id===window.location.hash)||all.find(s=>s.id==="hill")||all[0]);}
+choice.addEventListener("change",()=>{choose(all.find(s=>s.id===choice.value));if(!document.body.classList.contains("embedded"))window.location.hash=choice.value;});
+window.addEventListener("hashchange",fromHash);window.addEventListener("resize",draw);
+lookup.addEventListener("change",()=>pick(Number(lookup.value)));
+id("reset").addEventListener("click",reset);id("smaller").addEventListener("click",()=>zoom(.9));id("larger").addEventListener("click",()=>zoom(1.1));
+fromHash();
+})();
+</script></body></html>

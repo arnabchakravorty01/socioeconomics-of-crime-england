@@ -1,0 +1,297 @@
+source_lad_code,source_lad_name,lad25cd_exact,period_start,period_end,population_16_to_64_mid_2024,employment_rate_16_to_64_pct,employment_rate_16_to_64_status,unemployment_rate_16_plus_pct,unemployment_rate_16_plus_status,inactivity_rate_16_to_64_pct,inactivity_rate_16_to_64_status
+E06000001,Hartlepool,E06000001,2025-07,2026-06,59988,67.1,published,5.5,published,29.2,published
+E06000002,Middlesbrough,E06000002,2025-07,2026-06,98418,64.8,published,7.8,published,27.2,published
+E06000003,Redcar and Cleveland,E06000003,2025-07,2026-06,81553,73.5,published,4.7,published,22.9,published
+E06000004,Stockton-on-Tees,E06000004,2025-07,2026-06,126844,74.0,published,4.8,published,22.6,published
+E06000005,Darlington,E06000005,2025-07,2026-06,68652,74.9,published,5.3,published,20.7,published
+E06000006,Halton,E06000006,2025-07,2026-06,81811,75.3,published,5.2,published,18.2,published
+E06000007,Warrington,E06000007,2025-07,2026-06,133233,77.9,published,3.1,published,19.2,published
+E06000008,Blackburn with Darwen,E06000008,2025-07,2026-06,102473,68.7,published,5.4,published,27.7,published
+E06000009,Blackpool,E06000009,2025-07,2026-06,88588,66.5,published,4.9,published,30.5,published
+E06000010,"Kingston upon Hull, City of",E06000010,2025-07,2026-06,177306,64.6,published,5.9,published,30.8,published
+E06000011,East Riding of Yorkshire,E06000011,2025-07,2026-06,204130,78.1,published,3.8,published,17.3,published
+E06000012,North East Lincolnshire,E06000012,2025-07,2026-06,95608,73.7,published,4.7,published,22.4,published
+E06000013,North Lincolnshire,E06000013,2025-07,2026-06,101569,74.1,published,4.1,published,22.8,published
+E06000014,York,E06000014,2025-07,2026-06,138647,80.4,published,3.2,published,17.5,published
+E06000015,Derby,E06000015,2025-07,2026-06,174676,72.3,published,5.6,published,23.2,published
+E06000016,Leicester,E06000016,2025-07,2026-06,261385,68.4,published,7.5,published,25.7,published
+E06000017,Rutland,E06000017,2025-07,2026-06,24006,72.0,published,3.4,published,27.1,published
+E06000018,Nottingham,E06000018,2025-07,2026-06,230901,64.7,published,8.5,published,28.6,published
+E06000019,"Herefordshire, County of",E06000019,2025-07,2026-06,109194,80.9,published,3.8,published,15.3,published
+E06000020,Telford and Wrekin,E06000020,2025-07,2026-06,121785,77.0,published,4.2,published,20.1,published
+E06000021,Stoke-on-Trent,E06000021,2025-07,2026-06,168897,71.7,published,6.6,published,23.1,published
+E06000022,Bath and North East Somerset,E06000022,2025-07,2026-06,128918,77.2,published,3.4,published,20.1,published
+E06000023,"Bristol, City of",E06000023,2025-07,2026-06,349778,78.8,published,4.4,published,17.4,published
+E06000024,North Somerset,E06000024,2025-07,2026-06,131401,79.1,published,3.0,published,19.0,published
+E06000025,South Gloucestershire,E06000025,2025-07,2026-06,193315,83.7,published,3.0,published,14.3,published
+E06000026,Plymouth,E06000026,2025-07,2026-06,174719,79.0,published,3.8,published,18.9,published
+E06000027,Torbay,E06000027,2025-07,2026-06,80206,77.2,published,4.0,published,19.7,published
+E06000030,Swindon,E06000030,2025-07,2026-06,155927,78.0,published,4.4,published,17.3,published
+E06000031,Peterborough,E06000031,2025-07,2026-06,140271,75.5,published,5.1,published,21.5,published
+E06000032,Luton,E06000032,2025-07,2026-06,156422,66.5,published,6.8,published,27.8,published
+E06000033,Southend-on-Sea,E06000033,2025-07,2026-06,114258,77.4,published,4.7,published,18.6,published
+E06000034,Thurrock,E06000034,2025-07,2026-06,115411,76.2,published,5.2,published,18.6,published
+E06000035,Medway,E06000035,2025-07,2026-06,183288,78.8,published,3.8,published,18.3,published
+E06000036,Bracknell Forest,E06000036,2025-07,2026-06,84165,82.1,published,3.4,published,14.9,published
+E06000037,West Berkshire,E06000037,2025-07,2026-06,100702,83.3,published,2.8,published,13.9,published
+E06000038,Reading,E06000038,2025-07,2026-06,126045,81.3,published,4.0,published,15.9,published
+E06000039,Slough,E06000039,2025-07,2026-06,109505,72.2,published,6.4,published,20.6,published
+E06000040,Windsor and Maidenhead,E06000040,2025-07,2026-06,98854,80.3,published,3.1,published,17.1,published
+E06000041,Wokingham,E06000041,2025-07,2026-06,115333,79.9,published,3.6,published,15.9,published
+E06000042,Milton Keynes,E06000042,2025-07,2026-06,196168,76.8,published,4.9,published,18.7,published
+E06000043,Brighton and Hove,E06000043,2025-07,2026-06,202995,78.0,published,4.9,published,15.9,published
+E06000044,Portsmouth,E06000044,2025-07,2026-06,144067,78.4,published,4.4,published,18.1,published
+E06000045,Southampton,E06000045,2025-07,2026-06,178545,75.1,published,4.8,published,20.0,published
+E06000046,Isle of Wight,E06000046,2025-07,2026-06,78509,74.9,published,4.0,published,21.0,published
+E06000047,County Durham,E06000047,2025-07,2026-06,332052,72.2,published,4.5,published,24.0,published
+E06000049,Cheshire East,E06000049,2025-07,2026-06,252888,76.8,published,3.0,published,20.5,published
+E06000050,Cheshire West and Chester,E06000050,2025-07,2026-06,228247,81.4,published,3.6,published,13.6,published
+E06000051,Shropshire,E06000051,2025-07,2026-06,192339,77.4,published,3.6,published,19.8,published
+E06000052,Cornwall,E06000052,2025-07,2026-06,338792,76.4,published,3.3,published,20.4,published
+E06000053,Isles of Scilly,E06000053,2025-07,2026-06,1465,,[c],,[x],,[c]
+E06000054,Wiltshire,E06000054,2025-07,2026-06,311841,81.9,published,2.8,published,15.6,published
+E06000055,Bedford,E06000055,2025-07,2026-06,122104,79.7,published,4.2,published,18.7,published
+E06000056,Central Bedfordshire,E06000056,2025-07,2026-06,195667,85.4,published,3.2,published,11.4,published
+E06000057,Northumberland,E06000057,2025-07,2026-06,191328,72.2,published,4.1,published,24.5,published
+E06000058,"Bournemouth, Christchurch and Poole",E06000058,2025-07,2026-06,254144,78.0,published,3.6,published,19.0,published
+E06000059,Dorset,E06000059,2025-07,2026-06,212840,79.2,published,3.2,published,16.8,published
+E06000060,Buckinghamshire,E06000060,2025-07,2026-06,352942,79.5,published,3.4,published,18.1,published
+E06000061,North Northamptonshire,E06000061,2025-07,2026-06,231724,79.7,published,3.6,published,16.7,published
+E06000062,West Northamptonshire,E06000062,2025-07,2026-06,277546,76.3,published,3.4,published,20.4,published
+E06000063,Cumberland,E06000063,2025-07,2026-06,166852,77.1,published,3.0,published,18.2,published
+E06000064,Westmorland and Furness,E06000064,2025-07,2026-06,134967,78.4,published,1.6,published,19.8,published
+E06000065,North Yorkshire,E06000065,2025-07,2026-06,369521,78.3,published,2.8,published,20.1,published
+E06000066,Somerset,E06000066,2025-07,2026-06,340037,79.0,published,3.0,published,19.7,published
+E07000008,Cambridge,E07000008,2025-07,2026-06,110147,77.7,published,4.0,published,20.1,published
+E07000009,East Cambridgeshire,E07000009,2025-07,2026-06,56242,87.2,published,2.8,published,11.5,small sample
+E07000010,Fenland,E07000010,2025-07,2026-06,61994,74.7,published,4.2,published,21.4,published
+E07000011,Huntingdonshire,E07000011,2025-07,2026-06,116811,78.5,published,3.5,published,18.9,published
+E07000012,South Cambridgeshire,E07000012,2025-07,2026-06,104059,78.6,published,3.1,published,20.1,published
+E07000032,Amber Valley,E07000032,2025-07,2026-06,78858,76.8,published,3.7,published,20.0,published
+E07000033,Bolsover,E07000033,2025-07,2026-06,52218,69.0,published,4.2,published,27.8,published
+E07000034,Chesterfield,E07000034,2025-07,2026-06,64755,77.5,published,4.4,published,18.2,published
+E07000035,Derbyshire Dales,E07000035,2025-07,2026-06,40615,82.3,published,2.6,published,17.7,small sample
+E07000036,Erewash,E07000036,2025-07,2026-06,70825,81.4,published,4.1,published,15.7,small sample
+E07000037,High Peak,E07000037,2025-07,2026-06,55690,75.6,published,3.3,published,18.1,small sample
+E07000038,North East Derbyshire,E07000038,2025-07,2026-06,62527,80.5,published,3.7,published,15.8,small sample
+E07000039,South Derbyshire,E07000039,2025-07,2026-06,73547,75.4,published,3.6,published,24.0,published
+E07000040,East Devon,E07000040,2025-07,2026-06,85987,84.8,published,2.8,published,12.7,published
+E07000041,Exeter,E07000041,2025-07,2026-06,95625,72.1,published,4.0,published,25.4,published
+E07000042,Mid Devon,E07000042,2025-07,2026-06,49364,84.9,published,3.1,published,11.6,small sample
+E07000043,North Devon,E07000043,2025-07,2026-06,57972,83.2,published,3.2,published,14.7,small sample
+E07000044,South Hams,E07000044,2025-07,2026-06,51333,75.1,published,3.3,published,19.2,small sample
+E07000045,Teignbridge,E07000045,2025-07,2026-06,78599,84.0,published,2.5,published,14.9,published
+E07000046,Torridge,E07000046,2025-07,2026-06,38577,68.5,published,4.0,published,30.5,small sample
+E07000047,West Devon,E07000047,2025-07,2026-06,32935,75.9,published,2.8,published,21.0,small sample
+E07000061,Eastbourne,E07000061,2025-07,2026-06,61152,71.5,published,5.4,published,25.9,published
+E07000062,Hastings,E07000062,2025-07,2026-06,56145,65.2,published,5.8,published,29.4,published
+E07000063,Lewes,E07000063,2025-07,2026-06,58096,80.0,published,3.6,published,15.8,small sample
+E07000064,Rother,E07000064,2025-07,2026-06,50808,78.4,published,3.3,published,20.1,small sample
+E07000065,Wealden,E07000065,2025-07,2026-06,93959,80.6,published,2.9,published,17.1,published
+E07000066,Basildon,E07000066,2025-07,2026-06,120045,79.1,published,4.1,published,18.5,published
+E07000067,Braintree,E07000067,2025-07,2026-06,100123,78.7,published,3.8,published,18.2,published
+E07000068,Brentwood,E07000068,2025-07,2026-06,48412,79.3,published,3.7,published,19.3,small sample
+E07000069,Castle Point,E07000069,2025-07,2026-06,51757,82.4,published,2.5,published,16.7,small sample
+E07000070,Chelmsford,E07000070,2025-07,2026-06,116865,74.0,published,4.3,published,20.2,published
+E07000071,Colchester,E07000071,2025-07,2026-06,125828,74.8,published,3.7,published,22.3,published
+E07000072,Epping Forest,E07000072,2025-07,2026-06,84319,83.4,published,3.3,published,13.1,small sample
+E07000073,Harlow,E07000073,2025-07,2026-06,62270,82.9,published,4.3,published,13.0,small sample
+E07000074,Maldon,E07000074,2025-07,2026-06,40094,73.3,published,3.6,published,26.7,small sample
+E07000075,Rochford,E07000075,2025-07,2026-06,53155,73.0,published,3.6,published,25.3,small sample
+E07000076,Tendring,E07000076,2025-07,2026-06,85800,72.8,published,4.5,published,21.8,small sample
+E07000077,Uttlesford,E07000077,2025-07,2026-06,56627,78.0,published,3.3,published,20.6,published
+E07000078,Cheltenham,E07000078,2025-07,2026-06,76476,79.7,published,3.5,published,16.3,published
+E07000079,Cotswold,E07000079,2025-07,2026-06,52068,82.3,published,2.5,published,15.5,small sample
+E07000080,Forest of Dean,E07000080,2025-07,2026-06,52360,70.6,published,3.1,published,25.5,small sample
+E07000081,Gloucester,E07000081,2025-07,2026-06,88748,78.9,published,4.2,published,16.7,small sample
+E07000082,Stroud,E07000082,2025-07,2026-06,74295,81.4,published,3.0,published,14.2,published
+E07000083,Tewkesbury,E07000083,2025-07,2026-06,60305,80.6,published,3.2,published,17.9,small sample
+E07000084,Basingstoke and Deane,E07000084,2025-07,2026-06,121904,79.5,published,3.3,published,18.3,published
+E07000085,East Hampshire,E07000085,2025-07,2026-06,75878,78.2,published,3.1,published,19.3,published
+E07000086,Eastleigh,E07000086,2025-07,2026-06,87275,81.1,published,2.9,published,16.9,published
+E07000087,Fareham,E07000087,2025-07,2026-06,67012,84.5,published,2.6,published,14.3,small sample
+E07000088,Gosport,E07000088,2025-07,2026-06,49923,71.4,published,4.1,published,28.0,published
+E07000089,Hart,E07000089,2025-07,2026-06,62713,79.6,published,3.2,published,16.4,small sample
+E07000090,Havant,E07000090,2025-07,2026-06,73403,82.3,published,4.0,published,14.5,small sample
+E07000091,New Forest,E07000091,2025-07,2026-06,95841,77.9,published,2.9,published,19.4,published
+E07000092,Rushmoor,E07000092,2025-07,2026-06,69614,80.8,published,4.0,published,15.6,small sample
+E07000093,Test Valley,E07000093,2025-07,2026-06,80977,75.5,published,2.7,published,22.1,published
+E07000094,Winchester,E07000094,2025-07,2026-06,82671,78.2,published,3.4,published,19.2,small sample
+E07000095,Broxbourne,E07000095,2025-07,2026-06,63801,83.3,published,3.3,published,14.2,small sample
+E07000096,Dacorum,E07000096,2025-07,2026-06,100207,86.7,published,3.3,published,10.4,small sample
+E07000098,Hertsmere,E07000098,2025-07,2026-06,68045,72.7,published,4.1,published,24.1,published
+E07000099,North Hertfordshire,E07000099,2025-07,2026-06,83928,80.6,published,3.7,published,16.4,published
+E07000102,Three Rivers,E07000102,2025-07,2026-06,59435,82.5,published,3.7,published,14.5,small sample
+E07000103,Watford,E07000103,2025-07,2026-06,70728,74.9,published,5.3,published,17.9,small sample
+E07000105,Ashford,E07000105,2025-07,2026-06,85568,81.4,published,3.5,published,16.8,published
+E07000106,Canterbury,E07000106,2025-07,2026-06,99758,72.3,published,4.1,published,25.5,published
+E07000107,Dartford,E07000107,2025-07,2026-06,79691,83.0,published,3.5,published,14.1,small sample
+E07000108,Dover,E07000108,2025-07,2026-06,69282,76.6,published,3.6,published,21.0,published
+E07000109,Gravesham,E07000109,2025-07,2026-06,68234,60.4,published,4.7,published,34.9,small sample
+E07000110,Maidstone,E07000110,2025-07,2026-06,114980,80.8,published,3.2,published,18.3,published
+E07000111,Sevenoaks,E07000111,2025-07,2026-06,71596,71.0,published,3.0,published,25.3,published
+E07000112,Folkestone and Hythe,E07000112,2025-07,2026-06,65038,74.5,published,3.3,published,24.6,small sample
+E07000113,Swale,E07000113,2025-07,2026-06,96815,74.5,published,4.0,published,22.8,published
+E07000114,Thanet,E07000114,2025-07,2026-06,83191,74.0,published,4.5,published,21.8,published
+E07000115,Tonbridge and Malling,E07000115,2025-07,2026-06,83097,71.2,published,3.7,published,24.1,published
+E07000116,Tunbridge Wells,E07000116,2025-07,2026-06,71757,76.0,published,3.6,published,21.2,published
+E07000117,Burnley,E07000117,2025-07,2026-06,61010,72.5,published,5.0,published,26.6,published
+E07000118,Chorley,E07000118,2025-07,2026-06,74304,81.5,published,3.3,published,15.0,small sample
+E07000119,Fylde,E07000119,2025-07,2026-06,48188,71.2,published,3.2,published,25.5,published
+E07000120,Hyndburn,E07000120,2025-07,2026-06,53313,65.4,published,5.5,published,30.2,published
+E07000121,Lancaster,E07000121,2025-07,2026-06,91128,74.0,published,3.5,published,26.0,published
+E07000122,Pendle,E07000122,2025-07,2026-06,60254,74.5,published,5.5,published,23.4,small sample
+E07000123,Preston,E07000123,2025-07,2026-06,107301,74.1,published,5.0,published,21.3,published
+E07000124,Ribble Valley,E07000124,2025-07,2026-06,38748,81.0,published,2.8,published,16.8,small sample
+E07000125,Rossendale,E07000125,2025-07,2026-06,45132,78.0,published,3.9,published,17.0,small sample
+E07000126,South Ribble,E07000126,2025-07,2026-06,70553,77.4,published,3.2,published,20.7,published
+E07000127,West Lancashire,E07000127,2025-07,2026-06,74668,78.8,published,3.7,published,17.6,small sample
+E07000128,Wyre,E07000128,2025-07,2026-06,66946,75.5,published,3.3,published,22.6,small sample
+E07000129,Blaby,E07000129,2025-07,2026-06,66179,87.4,published,2.7,published,10.4,small sample
+E07000130,Charnwood,E07000130,2025-07,2026-06,120197,76.9,published,3.6,published,21.8,published
+E07000131,Harborough,E07000131,2025-07,2026-06,62742,82.7,published,3.2,published,8.4,small sample
+E07000132,Hinckley and Bosworth,E07000132,2025-07,2026-06,70031,81.7,published,3.1,published,16.1,published
+E07000133,Melton,E07000133,2025-07,2026-06,31836,82.5,published,3.2,published,16.1,small sample
+E07000134,North West Leicestershire,E07000134,2025-07,2026-06,69701,78.1,published,3.7,published,16.8,small sample
+E07000135,Oadby and Wigston,E07000135,2025-07,2026-06,37391,78.5,published,4.7,published,18.6,small sample
+E07000136,Boston,E07000136,2025-07,2026-06,42271,73.4,published,5.2,published,22.2,small sample
+E07000137,East Lindsey,E07000137,2025-07,2026-06,79092,71.8,published,4.0,published,25.3,published
+E07000138,Lincoln,E07000138,2025-07,2026-06,72252,75.8,published,4.7,published,18.9,small sample
+E07000139,North Kesteven,E07000139,2025-07,2026-06,72777,76.8,published,3.5,published,20.2,published
+E07000140,South Holland,E07000140,2025-07,2026-06,58113,84.8,published,3.3,published,12.1,small sample
+E07000141,South Kesteven,E07000141,2025-07,2026-06,86608,77.9,published,4.3,published,18.4,published
+E07000142,West Lindsey,E07000142,2025-07,2026-06,57360,77.1,published,3.8,published,22.9,small sample
+E07000143,Breckland,E07000143,2025-07,2026-06,85054,82.8,published,3.3,published,12.2,small sample
+E07000144,Broadland,E07000144,2025-07,2026-06,80107,83.9,published,2.9,published,13.5,published
+E07000145,Great Yarmouth,E07000145,2025-07,2026-06,58417,69.2,published,5.0,published,27.2,published
+E07000146,King's Lynn and West Norfolk,E07000146,2025-07,2026-06,89107,74.8,published,4.0,published,22.4,published
+E07000147,North Norfolk,E07000147,2025-07,2026-06,53717,72.9,published,3.9,published,22.8,published
+E07000148,Norwich,E07000148,2025-07,2026-06,101920,73.8,published,4.7,published,23.0,published
+E07000149,South Norfolk,E07000149,2025-07,2026-06,85752,81.6,published,3.4,published,16.8,published
+E07000170,Ashfield,E07000170,2025-07,2026-06,79686,74.3,published,4.7,published,23.9,published
+E07000171,Bassetlaw,E07000171,2025-07,2026-06,75020,81.1,published,3.4,published,15.8,small sample
+E07000172,Broxtowe,E07000172,2025-07,2026-06,70674,75.9,published,4.2,published,22.1,published
+E07000173,Gedling,E07000173,2025-07,2026-06,72994,80.7,published,4.4,published,14.2,published
+E07000174,Mansfield,E07000174,2025-07,2026-06,69446,71.1,published,4.8,published,25.2,published
+E07000175,Newark and Sherwood,E07000175,2025-07,2026-06,76570,74.4,published,4.2,published,22.7,published
+E07000176,Rushcliffe,E07000176,2025-07,2026-06,75904,77.6,published,3.3,published,19.8,published
+E07000177,Cherwell,E07000177,2025-07,2026-06,107694,85.7,published,3.1,published,11.1,published
+E07000178,Oxford,E07000178,2025-07,2026-06,120279,80.7,published,3.6,published,17.5,published
+E07000179,South Oxfordshire,E07000179,2025-07,2026-06,94907,85.1,published,2.5,published,14.5,published
+E07000180,Vale of White Horse,E07000180,2025-07,2026-06,90363,79.7,published,3.1,published,16.7,published
+E07000181,West Oxfordshire,E07000181,2025-07,2026-06,72487,90.8,published,2.6,published,7.3,small sample
+E07000192,Cannock Chase,E07000192,2025-07,2026-06,64910,80.1,published,4.1,published,15.5,small sample
+E07000193,East Staffordshire,E07000193,2025-07,2026-06,79594,82.3,published,4.2,published,16.0,small sample
+E07000194,Lichfield,E07000194,2025-07,2026-06,66340,79.0,published,3.9,published,19.0,small sample
+E07000195,Newcastle-under-Lyme,E07000195,2025-07,2026-06,79373,73.2,published,4.5,published,21.1,published
+E07000196,South Staffordshire,E07000196,2025-07,2026-06,66950,80.2,published,3.9,published,18.5,small sample
+E07000197,Stafford,E07000197,2025-07,2026-06,84723,80.6,published,3.5,published,16.4,published
+E07000198,Staffordshire Moorlands,E07000198,2025-07,2026-06,55635,71.2,published,3.8,published,25.6,small sample
+E07000199,Tamworth,E07000199,2025-07,2026-06,50232,81.7,published,3.3,published,18.3,small sample
+E07000200,Babergh,E07000200,2025-07,2026-06,55276,71.4,published,4.0,published,25.9,published
+E07000202,Ipswich,E07000202,2025-07,2026-06,87821,75.8,published,4.5,published,22.2,published
+E07000203,Mid Suffolk,E07000203,2025-07,2026-06,64850,76.5,published,3.2,published,19.8,published
+E07000207,Elmbridge,E07000207,2025-07,2026-06,86021,76.3,published,3.6,published,17.4,published
+E07000208,Epsom and Ewell,E07000208,2025-07,2026-06,51368,79.4,published,2.9,published,15.8,small sample
+E07000209,Guildford,E07000209,2025-07,2026-06,99505,82.5,published,2.9,published,14.1,published
+E07000210,Mole Valley,E07000210,2025-07,2026-06,51699,85.0,published,2.3,published,15.0,small sample
+E07000211,Reigate and Banstead,E07000211,2025-07,2026-06,98673,80.8,published,2.9,published,16.0,published
+E07000212,Runnymede,E07000212,2025-07,2026-06,60214,78.8,published,2.9,published,20.1,small sample
+E07000213,Spelthorne,E07000213,2025-07,2026-06,67260,71.1,published,4.3,published,22.6,small sample
+E07000214,Surrey Heath,E07000214,2025-07,2026-06,57984,91.0,published,2.5,published,7.9,small sample
+E07000215,Tandridge,E07000215,2025-07,2026-06,54055,75.5,published,2.9,published,21.5,small sample
+E07000216,Waverley,E07000216,2025-07,2026-06,79094,78.8,published,2.9,published,18.7,published
+E07000217,Woking,E07000217,2025-07,2026-06,66803,83.7,published,3.4,published,13.2,small sample
+E07000218,North Warwickshire,E07000218,2025-07,2026-06,40500,73.5,published,4.7,published,16.9,small sample
+E07000219,Nuneaton and Bedworth,E07000219,2025-07,2026-06,87040,81.0,published,4.5,published,15.8,published
+E07000220,Rugby,E07000220,2025-07,2026-06,76260,82.0,published,4.7,published,14.4,published
+E07000221,Stratford-on-Avon,E07000221,2025-07,2026-06,85247,78.6,published,3.2,published,20.2,published
+E07000222,Warwick,E07000222,2025-07,2026-06,98298,80.6,published,3.7,published,16.6,published
+E07000223,Adur,E07000223,2025-07,2026-06,37815,82.9,published,3.2,published,17.1,small sample
+E07000224,Arun,E07000224,2025-07,2026-06,94851,78.6,published,3.4,published,19.9,published
+E07000225,Chichester,E07000225,2025-07,2026-06,73187,84.0,published,3.2,published,16.0,small sample
+E07000226,Crawley,E07000226,2025-07,2026-06,80953,83.1,published,3.9,published,14.1,small sample
+E07000227,Horsham,E07000227,2025-07,2026-06,88671,86.6,published,2.5,published,12.2,small sample
+E07000228,Mid Sussex,E07000228,2025-07,2026-06,96829,79.9,published,2.7,published,18.6,published
+E07000229,Worthing,E07000229,2025-07,2026-06,69168,84.0,published,3.3,published,13.6,small sample
+E07000234,Bromsgrove,E07000234,2025-07,2026-06,59739,81.2,published,3.2,published,17.0,small sample
+E07000235,Malvern Hills,E07000235,2025-07,2026-06,46716,76.2,published,3.6,published,21.5,small sample
+E07000236,Redditch,E07000236,2025-07,2026-06,54282,79.1,published,4.7,published,16.3,small sample
+E07000237,Worcester,E07000237,2025-07,2026-06,68856,75.2,published,4.0,published,20.7,small sample
+E07000238,Wychavon,E07000238,2025-07,2026-06,80196,83.7,published,3.3,published,14.8,small sample
+E07000239,Wyre Forest,E07000239,2025-07,2026-06,60594,71.9,published,4.8,published,21.9,published
+E07000240,St Albans,E07000240,2025-07,2026-06,92515,81.8,published,3.6,published,13.2,published
+E07000241,Welwyn Hatfield,E07000241,2025-07,2026-06,80002,75.1,published,3.8,published,19.7,published
+E07000242,East Hertfordshire,E07000242,2025-07,2026-06,97080,82.5,published,2.9,published,15.4,small sample
+E07000243,Stevenage,E07000243,2025-07,2026-06,58850,76.5,published,3.9,published,19.9,small sample
+E07000244,East Suffolk,E07000244,2025-07,2026-06,138783,81.8,published,2.9,published,16.4,published
+E07000245,West Suffolk,E07000245,2025-07,2026-06,114581,75.3,published,4.0,published,18.8,published
+E08000001,Bolton,E08000001,2025-07,2026-06,190630,67.8,published,5.1,published,29.1,published
+E08000002,Bury,E08000002,2025-07,2026-06,122871,70.7,published,5.1,published,23.7,published
+E08000003,Manchester,E08000003,2025-07,2026-06,417700,75.7,published,5.1,published,21.2,published
+E08000004,Oldham,E08000004,2025-07,2026-06,155339,66.5,published,5.8,published,30.1,published
+E08000005,Rochdale,E08000005,2025-07,2026-06,145513,67.7,published,6.1,published,27.2,published
+E08000006,Salford,E08000006,2025-07,2026-06,200381,72.3,published,4.8,published,25.0,published
+E08000007,Stockport,E08000007,2025-07,2026-06,185090,74.6,published,3.5,published,23.1,published
+E08000008,Tameside,E08000008,2025-07,2026-06,150674,71.9,published,4.6,published,24.0,published
+E08000009,Trafford,E08000009,2025-07,2026-06,148280,81.3,published,3.4,published,16.3,published
+E08000010,Wigan,E08000010,2025-07,2026-06,214796,73.5,published,4.0,published,24.1,published
+E08000011,Knowsley,E08000011,2025-07,2026-06,102138,74.5,published,4.3,published,22.5,published
+E08000012,Liverpool,E08000012,2025-07,2026-06,343641,70.3,published,5.6,published,25.3,published
+E08000013,St. Helens,E08000013,2025-07,2026-06,116834,76.7,published,4.1,published,19.9,published
+E08000014,Sefton,E08000014,2025-07,2026-06,170066,74.8,published,4.3,published,21.9,published
+E08000015,Wirral,E08000015,2025-07,2026-06,196437,76.4,published,3.8,published,20.8,published
+E08000016,Barnsley,,2025-07,2026-06,155178,77.3,published,4.1,published,21.2,published
+E08000017,Doncaster,E08000017,2025-07,2026-06,196450,75.9,published,4.4,published,20.7,published
+E08000018,Rotherham,E08000018,2025-07,2026-06,169564,70.7,published,4.9,published,25.7,published
+E08000019,Sheffield,,2025-07,2026-06,381601,73.1,published,5.1,published,23.3,published
+E08000021,Newcastle upon Tyne,E08000021,2025-07,2026-06,218598,72.7,published,4.8,published,25.6,published
+E08000022,North Tyneside,E08000022,2025-07,2026-06,132171,73.8,published,4.4,published,22.9,published
+E08000023,South Tyneside,E08000023,2025-07,2026-06,91863,65.4,published,5.5,published,31.1,published
+E08000024,Sunderland,E08000024,2025-07,2026-06,178855,69.8,published,5.8,published,25.3,published
+E08000025,Birmingham,E08000025,2025-07,2026-06,770017,66.5,published,8.1,published,27.5,published
+E08000026,Coventry,E08000026,2025-07,2026-06,243301,74.3,published,5.9,published,21.2,published
+E08000027,Dudley,E08000027,2025-07,2026-06,201634,76.6,published,5.6,published,18.2,published
+E08000028,Sandwell,E08000028,2025-07,2026-06,223861,65.9,published,8.0,published,27.2,published
+E08000029,Solihull,E08000029,2025-07,2026-06,130773,75.8,published,4.8,published,19.2,published
+E08000030,Walsall,E08000030,2025-07,2026-06,181408,67.2,published,6.1,published,29.7,published
+E08000031,Wolverhampton,E08000031,2025-07,2026-06,175532,67.3,published,7.1,published,26.0,published
+E08000032,Bradford,E08000032,2025-07,2026-06,350274,69.9,published,6.3,published,24.7,published
+E08000033,Calderdale,E08000033,2025-07,2026-06,129891,72.4,published,4.8,published,22.7,published
+E08000034,Kirklees,E08000034,2025-07,2026-06,278717,70.7,published,5.3,published,25.0,published
+E08000035,Leeds,E08000035,2025-07,2026-06,556230,76.2,published,4.7,published,20.2,published
+E08000036,Wakefield,E08000036,2025-07,2026-06,228654,75.5,published,4.0,published,22.1,published
+E08000037,Gateshead,E08000037,2025-07,2026-06,125847,76.9,published,4.8,published,18.3,published
+E09000001,City of London,E09000001,2025-07,2026-06,13000,100.0,published,,[x],,[c]
+E09000002,Barking and Dagenham,E09000002,2025-07,2026-06,153806,67.5,published,8.7,published,26.8,published
+E09000003,Barnet,E09000003,2025-07,2026-06,261246,72.2,published,5.6,published,24.0,published
+E09000004,Bexley,E09000004,2025-07,2026-06,162071,77.4,published,5.2,published,17.4,published
+E09000005,Brent,E09000005,2025-07,2026-06,243774,73.4,published,7.8,published,18.7,published
+E09000006,Bromley,E09000006,2025-07,2026-06,210153,78.8,published,4.8,published,16.7,published
+E09000007,Camden,E09000007,2025-07,2026-06,159587,70.7,published,5.0,published,27.2,published
+E09000008,Croydon,E09000008,2025-07,2026-06,269659,74.7,published,6.0,published,21.8,published
+E09000009,Ealing,E09000009,2025-07,2026-06,264673,76.3,published,6.9,published,17.4,published
+E09000010,Enfield,E09000010,2025-07,2026-06,208979,66.5,published,8.2,published,26.6,published
+E09000011,Greenwich,E09000011,2025-07,2026-06,209216,77.0,published,6.0,published,19.7,published
+E09000012,Hackney,E09000012,2025-07,2026-06,195976,77.7,published,5.9,published,18.2,published
+E09000013,Hammersmith and Fulham,E09000013,2025-07,2026-06,139708,72.0,published,5.6,published,23.1,published
+E09000014,Haringey,E09000014,2025-07,2026-06,186728,73.5,published,6.0,published,22.8,published
+E09000015,Harrow,E09000015,2025-07,2026-06,174688,75.7,published,5.7,published,20.2,published
+E09000016,Havering,E09000016,2025-07,2026-06,171670,77.1,published,5.1,published,20.2,published
+E09000017,Hillingdon,E09000017,2025-07,2026-06,218847,72.5,published,6.9,published,21.1,published
+E09000018,Hounslow,E09000018,2025-07,2026-06,202972,73.9,published,6.1,published,19.2,published
+E09000019,Islington,E09000019,2025-07,2026-06,169711,73.1,published,6.2,published,19.3,published
+E09000020,Kensington and Chelsea,E09000020,2025-07,2026-06,102151,68.2,published,4.6,published,29.7,published
+E09000021,Kingston upon Thames,E09000021,2025-07,2026-06,113922,78.9,published,4.9,published,16.0,published
+E09000022,Lambeth,E09000022,2025-07,2026-06,241765,75.8,published,6.0,published,18.6,published
+E09000023,Lewisham,E09000023,2025-07,2026-06,214880,75.2,published,5.7,published,20.4,published
+E09000024,Merton,E09000024,2025-07,2026-06,147759,75.0,published,6.6,published,18.9,published
+E09000025,Newham,E09000025,2025-07,2026-06,271170,67.3,published,7.7,published,28.1,published
+E09000026,Redbridge,E09000026,2025-07,2026-06,211439,70.6,published,6.9,published,24.1,published
+E09000027,Richmond upon Thames,E09000027,2025-07,2026-06,124357,74.2,published,4.8,published,20.4,published
+E09000028,Southwark,E09000028,2025-07,2026-06,237084,76.1,published,5.9,published,17.9,published
+E09000029,Sutton,E09000029,2025-07,2026-06,136451,77.1,published,5.5,published,18.1,published
+E09000030,Tower Hamlets,E09000030,2025-07,2026-06,256242,72.3,published,7.4,published,19.9,published
+E09000031,Waltham Forest,E09000031,2025-07,2026-06,193593,80.3,published,5.7,published,16.0,published
+E09000032,Wandsworth,E09000032,2025-07,2026-06,251330,84.3,published,4.6,published,13.2,published
+E09000033,Westminster,E09000033,2025-07,2026-06,157248,78.4,published,4.2,published,18.8,published
